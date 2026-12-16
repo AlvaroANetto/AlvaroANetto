@@ -1,6 +1,6 @@
 # Alvaro - Desenvolvedor de Sistemas
 
-Bem-vindo ao meu perfil no GitHub! Sou estudante do curso técnico em Desenvolvimento de Sistemas no SENAI no 3 semestre, e estou sempre buscando melhorar minhas habilidades de programação e aprender novas tecnologias.
+Bem-vindo ao meu perfil no GitHub! Técnico em Desenvolvimento de Sistemas pelo SENAI, e estou sempre buscando melhorar minhas habilidades de programação e aprender novas tecnologias.
 
 Neste perfil, você vai encontrar diversos projetos que desenvolvi ao longo do meu curso e por conta própria. Cada um desses repositórios é uma oportunidade de aplicar os conhecimentos adquiridos em sala de aula e na prática.
 
